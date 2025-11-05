@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="16" passed="16" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-22T09:18:46 IST" name="Suite" finished-at="2025-07-22T09:20:51 IST" duration-ms="124815">
+    <groups>
+    </groups>
+    <test started-at="2025-07-22T09:18:46 IST" name="Test" finished-at="2025-07-22T09:20:51 IST" duration-ms="124815">
+      <class name="testcases.UIFunctionalityCheckOfLoanTenureCalculatorPage">
+        <test-method is-config="true" signature="confiBrowser(java.lang.String)[pri:0, instance:testcases.UIFunctionalityCheckOfLoanTenureCalculatorPage@2177849e]" started-at="2025-07-22T09:20:13 IST" name="confiBrowser" finished-at="2025-07-22T09:20:19 IST" duration-ms="5899" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- confiBrowser -->
+        <test-method is-config="true" signature="loanCalculatorObj()[pri:0, instance:testcases.UIFunctionalityCheckOfLoanTenureCalculatorPage@2177849e]" started-at="2025-07-22T09:20:19 IST" name="loanCalculatorObj" finished-at="2025-07-22T09:20:19 IST" duration-ms="525" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loanCalculatorObj -->
+        <test-method signature="checkInputBoxIsEnable()[pri:0, instance:testcases.UIFunctionalityCheckOfLoanTenureCalculatorPage@2177849e]" started-at="2025-07-22T09:20:19 IST" name="checkInputBoxIsEnable" finished-at="2025-07-22T09:20:19 IST" duration-ms="156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkInputBoxIsEnable -->
+        <test-method is-config="true" signature="loanCalculatorObj()[pri:0, instance:testcases.UIFunctionalityCheckOfLoanTenureCalculatorPage@2177849e]" started-at="2025-07-22T09:20:19 IST" name="loanCalculatorObj" finished-at="2025-07-22T09:20:20 IST" duration-ms="272" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loanCalculatorObj -->
+        <test-method signature="checkSliderMoveOrNot()[pri:0, instance:testcases.UIFunctionalityCheckOfLoanTenureCalculatorPage@2177849e]" started-at="2025-07-22T09:20:20 IST" name="checkSliderMoveOrNot" finished-at="2025-07-22T09:20:23 IST" duration-ms="3101" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkSliderMoveOrNot -->
+        <test-method is-config="true" signature="CloseBrowser()[pri:0, instance:testcases.UIFunctionalityCheckOfLoanTenureCalculatorPage@2177849e]" started-at="2025-07-22T09:20:23 IST" name="CloseBrowser" finished-at="2025-07-22T09:20:25 IST" duration-ms="2231" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseBrowser -->
+      </class> <!-- testcases.UIFunctionalityCheckOfLoanTenureCalculatorPage -->
+      <class name="testcases.UIFunctionalityCheckOfLoanCalculatorTest">
+        <test-method is-config="true" signature="confiBrowser(java.lang.String)[pri:0, instance:testcases.UIFunctionalityCheckOfLoanCalculatorTest@40cb8df7]" started-at="2025-07-22T09:20:25 IST" name="confiBrowser" finished-at="2025-07-22T09:20:33 IST" duration-ms="7786" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- confiBrowser -->
+        <test-method is-config="true" signature="loanCalculatorObj()[pri:0, instance:testcases.UIFunctionalityCheckOfLoanCalculatorTest@40cb8df7]" started-at="2025-07-22T09:20:33 IST" name="loanCalculatorObj" finished-at="2025-07-22T09:20:37 IST" duration-ms="4284" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loanCalculatorObj -->
+        <test-method signature="checkInputBoxIsEnable()[pri:0, instance:testcases.UIFunctionalityCheckOfLoanCalculatorTest@40cb8df7]" started-at="2025-07-22T09:20:37 IST" name="checkInputBoxIsEnable" finished-at="2025-07-22T09:20:37 IST" duration-ms="161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkInputBoxIsEnable -->
+        <test-method is-config="true" signature="loanCalculatorObj()[pri:0, instance:testcases.UIFunctionalityCheckOfLoanCalculatorTest@40cb8df7]" started-at="2025-07-22T09:20:37 IST" name="loanCalculatorObj" finished-at="2025-07-22T09:20:41 IST" duration-ms="4158" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loanCalculatorObj -->
+        <test-method signature="checkScaleChange()[pri:0, instance:testcases.UIFunctionalityCheckOfLoanCalculatorTest@40cb8df7]" started-at="2025-07-22T09:20:41 IST" name="checkScaleChange" finished-at="2025-07-22T09:20:42 IST" duration-ms="325" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkScaleChange -->
+        <test-method is-config="true" signature="loanCalculatorObj()[pri:0, instance:testcases.UIFunctionalityCheckOfLoanCalculatorTest@40cb8df7]" started-at="2025-07-22T09:20:42 IST" name="loanCalculatorObj" finished-at="2025-07-22T09:20:46 IST" duration-ms="4173" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loanCalculatorObj -->
+        <test-method signature="checkSliderMoveOrNot()[pri:0, instance:testcases.UIFunctionalityCheckOfLoanCalculatorTest@40cb8df7]" started-at="2025-07-22T09:20:46 IST" name="checkSliderMoveOrNot" finished-at="2025-07-22T09:20:49 IST" duration-ms="3153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkSliderMoveOrNot -->
+        <test-method is-config="true" signature="CloseBrowser()[pri:0, instance:testcases.UIFunctionalityCheckOfLoanCalculatorTest@40cb8df7]" started-at="2025-07-22T09:20:49 IST" name="CloseBrowser" finished-at="2025-07-22T09:20:51 IST" duration-ms="2347" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseBrowser -->
+      </class> <!-- testcases.UIFunctionalityCheckOfLoanCalculatorTest -->
+      <class name="testcases.UIFunctionalityCheckOfEmiCalculatorTest">
+        <test-method is-config="true" signature="confiBrowser(java.lang.String)[pri:0, instance:testcases.UIFunctionalityCheckOfEmiCalculatorTest@3541cb24]" started-at="2025-07-22T09:19:46 IST" name="confiBrowser" finished-at="2025-07-22T09:19:54 IST" duration-ms="7542" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- confiBrowser -->
+        <test-method is-config="true" signature="loanCalculatorObj()[pri:0, instance:testcases.UIFunctionalityCheckOfEmiCalculatorTest@3541cb24]" started-at="2025-07-22T09:19:54 IST" name="loanCalculatorObj" finished-at="2025-07-22T09:19:58 IST" duration-ms="4305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loanCalculatorObj -->
+        <test-method signature="checkInputBoxIsEnable()[pri:0, instance:testcases.UIFunctionalityCheckOfEmiCalculatorTest@3541cb24]" started-at="2025-07-22T09:19:58 IST" name="checkInputBoxIsEnable" finished-at="2025-07-22T09:19:58 IST" duration-ms="156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkInputBoxIsEnable -->
+        <test-method is-config="true" signature="loanCalculatorObj()[pri:0, instance:testcases.UIFunctionalityCheckOfEmiCalculatorTest@3541cb24]" started-at="2025-07-22T09:19:58 IST" name="loanCalculatorObj" finished-at="2025-07-22T09:20:03 IST" duration-ms="4145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loanCalculatorObj -->
+        <test-method signature="checkScaleChange()[pri:0, instance:testcases.UIFunctionalityCheckOfEmiCalculatorTest@3541cb24]" started-at="2025-07-22T09:20:03 IST" name="checkScaleChange" finished-at="2025-07-22T09:20:03 IST" duration-ms="310" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkScaleChange -->
+        <test-method is-config="true" signature="loanCalculatorObj()[pri:0, instance:testcases.UIFunctionalityCheckOfEmiCalculatorTest@3541cb24]" started-at="2025-07-22T09:20:03 IST" name="loanCalculatorObj" finished-at="2025-07-22T09:20:07 IST" duration-ms="4139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loanCalculatorObj -->
+        <test-method signature="checkSliderMoveOrNot()[pri:0, instance:testcases.UIFunctionalityCheckOfEmiCalculatorTest@3541cb24]" started-at="2025-07-22T09:20:07 IST" name="checkSliderMoveOrNot" finished-at="2025-07-22T09:20:10 IST" duration-ms="3093" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkSliderMoveOrNot -->
+        <test-method is-config="true" signature="CloseBrowser()[pri:0, instance:testcases.UIFunctionalityCheckOfEmiCalculatorTest@3541cb24]" started-at="2025-07-22T09:20:10 IST" name="CloseBrowser" finished-at="2025-07-22T09:20:13 IST" duration-ms="2487" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseBrowser -->
+      </class> <!-- testcases.UIFunctionalityCheckOfEmiCalculatorTest -->
+      <class name="testcases.HomeLoanTest">
+        <test-method is-config="true" signature="configBrowser(java.lang.String)[pri:0, instance:testcases.HomeLoanTest@5939a379]" started-at="2025-07-22T09:19:22 IST" name="configBrowser" finished-at="2025-07-22T09:19:30 IST" duration-ms="7617" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBrowser -->
+        <test-method is-config="true" signature="HomePageObj()[pri:0, instance:testcases.HomeLoanTest@5939a379]" started-at="2025-07-22T09:19:30 IST" name="HomePageObj" finished-at="2025-07-22T09:19:30 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- HomePageObj -->
+        <test-method is-config="true" signature="WriteExcelClass()[pri:0, instance:testcases.HomeLoanTest@5939a379]" started-at="2025-07-22T09:19:30 IST" name="WriteExcelClass" finished-at="2025-07-22T09:19:30 IST" duration-ms="30" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- WriteExcelClass -->
+        <test-method signature="EnterNegativeValues()[pri:0, instance:testcases.HomeLoanTest@5939a379]" started-at="2025-07-22T09:19:30 IST" name="EnterNegativeValues" finished-at="2025-07-22T09:19:32 IST" duration-ms="1924" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EnterNegativeValues -->
+        <test-method is-config="true" signature="HomePageObj()[pri:0, instance:testcases.HomeLoanTest@5939a379]" started-at="2025-07-22T09:19:32 IST" name="HomePageObj" finished-at="2025-07-22T09:19:32 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- HomePageObj -->
+        <test-method signature="chekDefaultCarLoanEMIValues()[pri:0, instance:testcases.HomeLoanTest@5939a379]" started-at="2025-07-22T09:19:32 IST" name="chekDefaultCarLoanEMIValues" finished-at="2025-07-22T09:19:32 IST" duration-ms="382" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- chekDefaultCarLoanEMIValues -->
+        <test-method is-config="true" signature="WriteExcelClass()[pri:0, instance:testcases.HomeLoanTest@5939a379]" started-at="2025-07-22T09:19:32 IST" name="WriteExcelClass" finished-at="2025-07-22T09:19:32 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- WriteExcelClass -->
+        <test-method is-config="true" signature="HomePageObj()[pri:0, instance:testcases.HomeLoanTest@5939a379]" started-at="2025-07-22T09:19:32 IST" name="HomePageObj" finished-at="2025-07-22T09:19:32 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- HomePageObj -->
+        <test-method signature="enterHomeLoanAmount()[pri:0, instance:testcases.HomeLoanTest@5939a379]" started-at="2025-07-22T09:19:32 IST" name="enterHomeLoanAmount" finished-at="2025-07-22T09:19:34 IST" duration-ms="1793" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterHomeLoanAmount -->
+        <test-method is-config="true" signature="WriteExcelClass()[pri:0, instance:testcases.HomeLoanTest@5939a379]" started-at="2025-07-22T09:19:32 IST" name="WriteExcelClass" finished-at="2025-07-22T09:19:32 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- WriteExcelClass -->
+        <test-method is-config="true" signature="HomePageObj()[pri:0, instance:testcases.HomeLoanTest@5939a379]" started-at="2025-07-22T09:19:34 IST" name="HomePageObj" finished-at="2025-07-22T09:19:34 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- HomePageObj -->
+        <test-method signature="extractDataYear()[pri:0, instance:testcases.HomeLoanTest@5939a379]" started-at="2025-07-22T09:19:34 IST" name="extractDataYear" finished-at="2025-07-22T09:19:44 IST" duration-ms="10586" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- extractDataYear -->
+        <test-method is-config="true" signature="WriteExcelClass()[pri:0, instance:testcases.HomeLoanTest@5939a379]" started-at="2025-07-22T09:19:34 IST" name="WriteExcelClass" finished-at="2025-07-22T09:19:34 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- WriteExcelClass -->
+        <test-method is-config="true" signature="CloseBrowser()[pri:0, instance:testcases.HomeLoanTest@5939a379]" started-at="2025-07-22T09:19:44 IST" name="CloseBrowser" finished-at="2025-07-22T09:19:46 IST" duration-ms="1976" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseBrowser -->
+      </class> <!-- testcases.HomeLoanTest -->
+      <class name="testcases.CarLoansTest">
+        <test-method is-config="true" signature="confiBrowser(java.lang.String)[pri:0, instance:testcases.CarLoansTest@44a7bfbc]" started-at="2025-07-22T09:18:46 IST" name="confiBrowser" finished-at="2025-07-22T09:18:58 IST" duration-ms="11426" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- confiBrowser -->
+        <test-method is-config="true" signature="HomePageObj()[pri:0, instance:testcases.CarLoansTest@44a7bfbc]" started-at="2025-07-22T09:18:58 IST" name="HomePageObj" finished-at="2025-07-22T09:18:58 IST" duration-ms="61" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- HomePageObj -->
+        <test-method signature="EnterNegativeValues()[pri:0, instance:testcases.CarLoansTest@44a7bfbc]" started-at="2025-07-22T09:18:58 IST" name="EnterNegativeValues" finished-at="2025-07-22T09:19:04 IST" duration-ms="5751" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EnterNegativeValues -->
+        <test-method is-config="true" signature="HomePageObj()[pri:0, instance:testcases.CarLoansTest@44a7bfbc]" started-at="2025-07-22T09:19:04 IST" name="HomePageObj" finished-at="2025-07-22T09:19:04 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- HomePageObj -->
+        <test-method signature="checkLoanEMIAndInterestPayable()[pri:0, instance:testcases.CarLoansTest@44a7bfbc]" started-at="2025-07-22T09:19:04 IST" name="checkLoanEMIAndInterestPayable" finished-at="2025-07-22T09:19:10 IST" duration-ms="6082" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkLoanEMIAndInterestPayable -->
+        <test-method is-config="true" signature="HomePageObj()[pri:0, instance:testcases.CarLoansTest@44a7bfbc]" started-at="2025-07-22T09:19:10 IST" name="HomePageObj" finished-at="2025-07-22T09:19:10 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- HomePageObj -->
+        <test-method signature="chekDefaultCarLoanEMIValues()[pri:0, instance:testcases.CarLoansTest@44a7bfbc]" started-at="2025-07-22T09:19:10 IST" name="chekDefaultCarLoanEMIValues" finished-at="2025-07-22T09:19:14 IST" duration-ms="4289" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- chekDefaultCarLoanEMIValues -->
+        <test-method signature="enterCarLoanAmount()[pri:0, instance:testcases.CarLoansTest@44a7bfbc]" started-at="2025-07-22T09:19:14 IST" name="enterCarLoanAmount" finished-at="2025-07-22T09:19:20 IST" duration-ms="5503" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterCarLoanAmount -->
+        <test-method is-config="true" signature="HomePageObj()[pri:0, instance:testcases.CarLoansTest@44a7bfbc]" started-at="2025-07-22T09:19:14 IST" name="HomePageObj" finished-at="2025-07-22T09:19:14 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- HomePageObj -->
+        <test-method is-config="true" signature="CloseBrowser()[pri:0, instance:testcases.CarLoansTest@44a7bfbc]" started-at="2025-07-22T09:19:20 IST" name="CloseBrowser" finished-at="2025-07-22T09:19:22 IST" duration-ms="2548" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseBrowser -->
+      </class> <!-- testcases.CarLoansTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
